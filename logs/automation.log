@@ -1,0 +1,32 @@
+16:47:59.738 [main] INFO  api.test.UserTest - ***** Creating user *****
+16:48:02.128 [main] INFO  api.test.UserTest - ***** User is created *****
+16:48:02.141 [main] INFO  api.test.UserTest - ***** Reading user info  *****
+16:48:03.261 [main] INFO  api.test.UserTest - ***** User info is displayed *****
+16:48:03.264 [main] INFO  api.test.UserTest - ***** Updating user *****
+16:48:05.499 [main] INFO  api.test.UserTest - ***** user data updated *****
+16:48:05.501 [main] INFO  api.test.UserTest - ***** deleting user *****
+16:48:06.619 [main] INFO  api.test.UserTest - *****  user is deleted  *****
+18:27:54.004 [main] INFO  api.test.UserTest - ***** Creating user *****
+18:27:56.463 [main] INFO  api.test.UserTest - ***** User is created *****
+18:27:56.472 [main] INFO  api.test.UserTest - ***** Reading user info  *****
+18:27:57.598 [main] INFO  api.test.UserTest - ***** User info is displayed *****
+18:27:57.600 [main] INFO  api.test.UserTest - ***** Updating user *****
+18:27:59.847 [main] INFO  api.test.UserTest - ***** user data updated *****
+18:27:59.849 [main] INFO  api.test.UserTest - ***** deleting user *****
+18:28:00.952 [main] INFO  api.test.UserTest - ***** user is deleted *****
+19:02:54.322 [main] INFO  api.test.UserTest - ***** Creating user *****
+19:02:57.047 [main] INFO  api.test.UserTest - ***** User is created *****
+19:02:57.057 [main] INFO  api.test.UserTest - ***** Reading user info  *****
+19:02:58.182 [main] INFO  api.test.UserTest - ***** User info is displayed *****
+19:02:58.185 [main] INFO  api.test.UserTest - ***** Updating user *****
+19:03:00.370 [main] INFO  api.test.UserTest - ***** user data updated *****
+19:03:00.371 [main] INFO  api.test.UserTest - ***** deleting user *****
+19:03:01.446 [main] INFO  api.test.UserTest - ***** user is deleted *****
+12:33:04.709 [main] INFO  api.test.UserTest - ***** Creating user *****
+12:33:07.779 [main] INFO  api.test.UserTest - ***** User is created *****
+12:33:07.787 [main] INFO  api.test.UserTest - ***** Reading user info  *****
+12:33:08.945 [main] INFO  api.test.UserTest - ***** User info is displayed *****
+12:33:08.949 [main] INFO  api.test.UserTest - ***** Updating user *****
+12:33:11.220 [main] INFO  api.test.UserTest - ***** user data updated *****
+12:33:11.225 [main] INFO  api.test.UserTest - ***** deleting user *****
+12:33:12.329 [main] INFO  api.test.UserTest - ***** user is deleted *****
